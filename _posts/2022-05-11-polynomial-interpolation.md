@@ -183,7 +183,7 @@ c = M^{-1} y =
     1 & 1 & 1 & 1 & \ldots & 1 \\
     1 & 2 & 4 & 8 & \ldots & 2^k \\
     1 & 3 & 9 & 27 & \ldots & 3^k \\
-    \vdots & \vdots & \vdots & \vdots & \vdots \\
+    \vdots & \vdots & \vdots & \vdots & \ddots & vdots \\
     1 & k & k^2 & k^3 & \ldots & k^k 
 \end{bmatrix}^{-1}
 \begin{bmatrix}

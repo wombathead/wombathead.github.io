@@ -13,7 +13,7 @@ Weather
 - [Windy](https://www.windy.com/)
 
 Documents
-- GPC pilot guides
+- GPC [documents](https://www.doc.glidingaustralia.org/index.php) and pilot guides
   - [Units 1-26](https://www.doc.glidingaustralia.org/index.php?option=com_docman&view=download&alias=3127-00-combined-pilot-guides-1-26-solo&category_slug=pilot-guides&Itemid=101)
   - [Units 27-44](https://www.doc.glidingaustralia.org/index.php?option=com_docman&view=download&alias=3128-00-combined-pilot-guides-27-44-gpc&category_slug=pilot-guides&Itemid=101)
 - [GPC progression chart](https://www.doc.glidingaustralia.org/index.php?option=com_docman&view=download&alias=2985-gpc-syllabus-progression-chart-a2-1&category_slug=gpc-resources&Itemid=101)

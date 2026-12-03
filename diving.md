@@ -19,6 +19,8 @@ Forecasts
   - [Dive Pelagic](https://divepelagic.com/)
 
 Misc
+  - [PADI DiveChek](https://learning.padi.com/training/dashboard) if you need to prove your PADI certs
   - [Nigel Hewitt](https://www.nigelhewitt.co.uk/)
   - [The Theoretical Diver](https://scubaboard.com/community/threads/beginners-guide-to-bp-w.575576/)
   - A [beginner's guide to backplate and wing](https://scubaboard.com/community/threads/beginners-guide-to-bp-w.575576/)
+  - [The Seaslug Forum](https://www.seaslugforum.net/)
